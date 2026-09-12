@@ -1,0 +1,78 @@
+body.bathroom-page {
+  --accent: #a9b89a;
+  --line: rgba(239, 244, 235, 0.25);
+  --muted: rgba(238, 243, 234, 0.66);
+  background: #131b19;
+}
+
+.bathroom-page .vignette {
+  background:
+    linear-gradient(90deg, rgba(8, 14, 12, 0.42), transparent 29%, transparent 76%, rgba(8, 14, 12, 0.11)),
+    linear-gradient(0deg, rgba(8, 14, 12, 0.32), transparent 29%, transparent 82%, rgba(8, 14, 12, 0.2));
+}
+
+.bathroom-page .topbar,
+.bathroom-page .footer {
+  border-color: rgba(234, 240, 231, 0.24);
+  background: linear-gradient(180deg, rgba(13, 22, 19, 0.14), rgba(13, 22, 19, 0));
+}
+
+.bathroom-page .footer {
+  background: linear-gradient(0deg, rgba(13, 22, 19, 0.18), rgba(13, 22, 19, 0));
+}
+
+.bathroom-page .brand-mark {
+  border-color: rgba(219, 230, 213, 0.57);
+}
+
+.bathroom-page .intro {
+  top: 52%;
+}
+
+.bathroom-page .intro h1 {
+  color: #f3f0e8;
+  text-shadow: 0 6px 34px rgba(18, 28, 24, 0.28);
+}
+
+.bathroom-page .lede {
+  color: rgba(243, 244, 237, 0.74);
+}
+
+.bathroom-page .view-button {
+  text-shadow: 0 1px 12px rgba(9, 14, 12, 0.34);
+}
+
+.bathroom-page .mode-dot::after {
+  background: #c4d0b8;
+  box-shadow: 0 0 13px rgba(196, 208, 184, 0.72);
+}
+
+.bathroom-page .mode-toggle.is-evening .mode-dot::after {
+  background: #e0aa75;
+  box-shadow: 0 0 16px rgba(224, 170, 117, 0.92);
+}
+
+.bathroom-page .loader {
+  background: #131b19;
+}
+
+.bathroom-page .plan-proof {
+  border-color: rgba(215, 227, 211, 0.3);
+  background: rgba(18, 28, 24, 0.84);
+}
+
+.bathroom-page.capture-plan .vignette {
+  opacity: 0.18;
+}
+
+@media (max-width: 850px) {
+  .bathroom-page .intro {
+    top: 54%;
+  }
+}
+
+@media (max-height: 620px) {
+  .bathroom-page .intro {
+    display: none;
+  }
+}

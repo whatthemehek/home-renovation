@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="An immersive Three.js reconstruction of a bespoke smoked-oak kitchen."
+    />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23171615'/%3E%3Cpath d='M18 48V16l28 32V16' fill='none' stroke='%23c2a178' stroke-width='4'/%3E%3C/svg%3E" />
+    <title>Niche House — Kitchen Study</title>
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="scene" aria-label="Interactive 3D kitchen reconstruction"></canvas>
+
+      <div class="grain" aria-hidden="true"></div>
+      <div class="vignette" aria-hidden="true"></div>
+
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Niche House">
+          <span class="brand-mark">N</span>
+          <span>
+            <strong>NICHE HOUSE</strong>
+            <small>KITCHEN STUDY / 01</small>
+          </span>
+        </a>
+        <div class="project-meta">
+          <span>PLUM WALNUT</span>
+          <i></i>
+          <span>BRECCIA STONE</span>
+          <i></i>
+          <a href="/bathroom/">BATHROOM</a>
+          <i></i>
+          <a href="/living-room/" target="_blank" rel="noopener noreferrer" aria-label="Open the Living Room study in a new tab">LIVING ROOM</a>
+        </div>
+      </header>
+
+      <section class="intro">
+        <p class="eyebrow"><span></span> OVEN ON NICHE WALL</p>
+        <h1>Quiet<br />Monument.</h1>
+        <p class="lede">
+          A sculpted kitchen in cool plum-brown walnut, dimensional fluting, brass and creamy limewash.
+        </p>
+      </section>
+
+      <aside class="view-panel" aria-label="Scene views">
+        <span class="view-label">VIEWPOINT</span>
+        <div class="view-list">
+          <button class="view-button is-active" data-view="hero">
+            <span>01</span> Hero
+          </button>
+          <button class="view-button" data-view="oven">
+            <span>02</span> Niche
+          </button>
+          <button class="view-button" data-view="cook">
+            <span>03</span> Cook wall
+          </button>
+          <button class="view-button" data-view="cookdepth">
+            <span>04</span> Depth study
+          </button>
+          <button class="view-button" data-view="cookscale">
+            <span>05</span> Human scale
+          </button>
+          <button class="view-button" data-view="island">
+            <span>06</span> Island
+          </button>
+          <button class="view-button" data-view="cornerproof">
+            <span>07</span> L alignment
+          </button>
+          <button class="view-button" data-view="pantry">
+            <span>08</span> Pantry
+          </button>
+          <button class="view-button" data-view="plan">
+            <span>09</span> Kitchen plan
+          </button>
+          <button class="view-button" data-view="fullplan">
+            <span>10</span> Full plan
+          </button>
+        </div>
+      </aside>
+
+      <aside class="plan-proof" aria-label="Verified plan dimensions">
+        <span>OVERHEAD / VERIFIED</span>
+        <strong>244″ MODULE END · 246″ FRAME</strong>
+        <small>28″ OVEN WALL → 50″ AISLE → ISLAND · 48″ COOK-WALL CLEARANCE</small>
+      </aside>
+
+      <footer class="footer">
+        <button class="mode-toggle" type="button" aria-label="Toggle evening lighting">
+          <span class="mode-dot"></span>
+          <span class="mode-copy">
+            <small>ATMOSPHERE</small>
+            <strong>DAYLIGHT</strong>
+          </span>
+        </button>
+        <p class="hint"><span class="mouse-icon"></span> Drag to orbit &nbsp;·&nbsp; Scroll to explore</p>
+        <p class="credits">130″ ISLAND &nbsp; / &nbsp; MEASURED 214″ FACADE</p>
+      </footer>
+
+      <div class="loader" aria-live="polite">
+        <div class="loader-word">NICHE</div>
+        <div class="loader-track"><span></span></div>
+        <p>ASSEMBLING THE ROOM</p>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

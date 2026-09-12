@@ -1,0 +1,26 @@
+{
+  "name": "niche-kitchen-threejs",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "capture": "node scripts/capture.mjs",
+    "capture:bathroom": "node scripts/capture-bathroom.mjs",
+    "capture:living-room": "node scripts/capture-living-room.mjs",
+    "overhead:bathroom": "node scripts/generate-bathroom-overhead.mjs",
+    "floorplan": "node scripts/generate-floorplan.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "smoke:bathroom": "node scripts/smoke-bathroom.mjs",
+    "smoke:living-room": "node scripts/smoke-living-room.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "playwright-core": "1.49.1",
+    "vite": "5.4.14"
+  }
+}

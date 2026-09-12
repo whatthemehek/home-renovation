@@ -1,0 +1,218 @@
+body.living-room-page {
+  --accent: #c6a77e;
+  --line: rgba(246, 238, 225, 0.24);
+  --muted: rgba(244, 235, 220, 0.66);
+  background: #1a1714;
+}
+
+.living-room-page .vignette {
+  background:
+    linear-gradient(90deg, rgba(16, 11, 8, 0.4), transparent 28%, transparent 75%, rgba(16, 11, 8, 0.14)),
+    linear-gradient(0deg, rgba(16, 11, 8, 0.34), transparent 28%, transparent 83%, rgba(16, 11, 8, 0.18));
+}
+
+.living-room-page .topbar,
+.living-room-page .footer {
+  border-color: rgba(246, 238, 225, 0.23);
+  background: linear-gradient(180deg, rgba(26, 20, 15, 0.15), rgba(26, 20, 15, 0));
+}
+
+.living-room-page .footer {
+  background: linear-gradient(0deg, rgba(26, 20, 15, 0.2), rgba(26, 20, 15, 0));
+}
+
+.living-room-page .brand-mark {
+  border-color: rgba(237, 219, 194, 0.58);
+}
+
+.living-room-page .intro h1 {
+  color: #f4eee5;
+  text-shadow: 0 6px 34px rgba(28, 19, 12, 0.3);
+}
+
+.living-room-page .lede {
+  color: rgba(246, 239, 229, 0.73);
+}
+
+.living-room-page .view-button {
+  text-shadow: 0 1px 12px rgba(18, 12, 8, 0.36);
+}
+
+.living-room-page .mode-dot::after {
+  background: #dcc49e;
+  box-shadow: 0 0 13px rgba(220, 196, 158, 0.72);
+}
+
+.living-room-page .mode-toggle.is-evening .mode-dot::after {
+  background: #d8854d;
+  box-shadow: 0 0 16px rgba(216, 133, 77, 0.92);
+}
+
+.living-room-page .loader {
+  background: #1a1714;
+}
+
+.living-room-page .plan-proof {
+  border-color: rgba(235, 218, 194, 0.3);
+  background: rgba(30, 23, 17, 0.85);
+}
+
+.living-room-page .bookcase-options {
+  position: fixed;
+  right: 4vw;
+  bottom: 108px;
+  z-index: 4;
+  width: 238px;
+  margin: 0;
+  padding: 12px 14px 10px;
+  border: 1px solid rgba(235, 218, 194, 0.25);
+  background: linear-gradient(145deg, rgba(29, 23, 18, 0.86), rgba(21, 17, 14, 0.7));
+  box-shadow: 0 14px 42px rgba(10, 7, 5, 0.2);
+  backdrop-filter: blur(13px);
+}
+
+.living-room-page .bookcase-options legend {
+  padding: 0 7px;
+  color: rgba(246, 239, 229, 0.58);
+  font-size: 7px;
+  letter-spacing: 0.22em;
+}
+
+.living-room-page .bookcase-option {
+  position: relative;
+  display: grid;
+  min-height: 45px;
+  grid-template-columns: 27px 1fr;
+  align-items: center;
+  border-top: 1px solid rgba(246, 238, 225, 0.12);
+  color: rgba(246, 239, 229, 0.55);
+  cursor: pointer;
+  transition: color 180ms ease, background 180ms ease;
+}
+
+.living-room-page .bookcase-option:first-of-type {
+  border-top: 0;
+}
+
+.living-room-page .bookcase-option:hover,
+.living-room-page .bookcase-option.is-active,
+.living-room-page .bookcase-option:has(input:checked) {
+  color: #fff;
+}
+
+.living-room-page .bookcase-option.is-active,
+.living-room-page .bookcase-option:has(input:checked) {
+  background: linear-gradient(90deg, rgba(198, 167, 126, 0.13), transparent 82%);
+}
+
+.living-room-page .bookcase-option::before {
+  content: "";
+  position: absolute;
+  left: -14px;
+  width: 0;
+  height: 1px;
+  background: var(--accent);
+  transition: width 180ms ease;
+}
+
+.living-room-page .bookcase-option.is-active::before,
+.living-room-page .bookcase-option:has(input:checked)::before {
+  width: 18px;
+}
+
+.living-room-page .bookcase-option input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.living-room-page .bookcase-option:has(input:focus-visible) {
+  outline: 1px solid rgba(220, 196, 158, 0.82);
+  outline-offset: 3px;
+}
+
+.living-room-page .bookcase-option-number {
+  color: rgba(246, 239, 229, 0.35);
+  font-size: 7px;
+  letter-spacing: 0.12em;
+}
+
+.living-room-page .bookcase-option-copy strong,
+.living-room-page .bookcase-option-copy small {
+  display: block;
+}
+
+.living-room-page .bookcase-option-copy strong {
+  font-size: 9px;
+  font-weight: 400;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.living-room-page .bookcase-option-copy small {
+  margin-top: 4px;
+  color: rgba(246, 239, 229, 0.42);
+  font-size: 6px;
+  letter-spacing: 0.08em;
+}
+
+.living-room-page.capture-mode .bookcase-options {
+  display: none;
+}
+
+.living-room-page.capture-plan .vignette {
+  opacity: 0.2;
+}
+
+body.living-room-page.capture-plan .plan-proof {
+  left: 16px;
+  bottom: 14px;
+  min-width: 0;
+  max-width: 270px;
+  gap: 3px;
+  padding: 7px 9px 6px;
+  border-color: rgba(235, 218, 194, 0.38);
+  background: rgba(30, 23, 17, 0.76);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(7px);
+}
+
+body.living-room-page.capture-plan .plan-proof strong {
+  font-size: 16px;
+}
+
+body.living-room-page.capture-plan .plan-proof span,
+body.living-room-page.capture-plan .plan-proof small {
+  font-size: 6px;
+  line-height: 1.3;
+}
+
+@media (max-height: 620px) {
+  .living-room-page .intro {
+    display: none;
+  }
+
+  .living-room-page .bookcase-options {
+    bottom: 96px;
+    width: 194px;
+    padding-top: 7px;
+    padding-bottom: 6px;
+  }
+
+  .living-room-page .bookcase-option {
+    min-height: 34px;
+  }
+
+  .living-room-page .bookcase-option-copy small {
+    display: none;
+  }
+}
+
+@media (max-width: 850px) {
+  .living-room-page .bookcase-options {
+    right: 5vw;
+    width: min(218px, 72vw);
+  }
+}

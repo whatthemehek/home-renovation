@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="An interactive Three.js reconstruction of a compact garden bathroom."
+    />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23131b19'/%3E%3Cpath d='M16 48V16h32v32M32 16v32' fill='none' stroke='%239eb09d' stroke-width='3'/%3E%3C/svg%3E" />
+    <title>Niche House — Garden Bathroom Study</title>
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="scene" aria-label="Interactive 3D bathroom reconstruction"></canvas>
+
+      <div class="grain" aria-hidden="true"></div>
+      <div class="vignette" aria-hidden="true"></div>
+
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Return to bathroom hero view">
+          <span class="brand-mark">N</span>
+          <span>
+            <strong>NICHE HOUSE</strong>
+            <small>BATHROOM STUDY / 02</small>
+          </span>
+        </a>
+        <div class="project-meta">
+          <span>CURBLESS SHOWER</span>
+          <i></i>
+          <span>GLASS-BLOCK WALL</span>
+          <i></i>
+          <a href="/">KITCHEN STUDY</a>
+          <i></i>
+          <a href="/living-room/" target="_blank" rel="noopener noreferrer" aria-label="Open the Living Room study in a new tab">LIVING ROOM</a>
+        </div>
+      </header>
+
+      <section class="intro">
+        <p class="eyebrow"><span></span> GARDEN BATHROOM</p>
+        <h1>Light<br />Court.</h1>
+        <p class="lede">
+          A compact bath organized around a marble-trimmed squared-arch pocket shower,
+          a full-height glass-block window, one continuous dark-stone counter datum,
+          and warm seamless mineral surfaces.
+        </p>
+      </section>
+
+      <aside class="view-panel" aria-label="Bathroom scene views">
+        <span class="view-label">VIEWPOINT</span>
+        <div class="view-list">
+          <button class="view-button is-active" data-view="hero"><span>01</span> Room</button>
+          <button class="view-button" data-view="vanity" aria-label="Open the vanity reference elevation"><span>02</span> Vanity</button>
+          <button class="view-button" data-view="shower"><span>03</span> Shower</button>
+          <button class="view-button" data-view="window"><span>04</span> Glass blocks</button>
+          <button class="view-button" data-view="toilet"><span>05</span> Toilet</button>
+          <button class="view-button" data-view="stone"><span>06</span> Stone</button>
+          <button class="view-button" data-view="plan"><span>07</span> Plan</button>
+          <button class="view-button" data-view="showerdoor" aria-label="Open the squared-arch pocket shower-door elevation"><span>08</span> Door</button>
+          <button class="view-button" data-view="showerfixtures" aria-label="Open the door-side shower fixture and niche elevation"><span>09</span> Fixture niche</button>
+          <button class="view-button" data-view="showerbench" aria-label="Open the opposing marble niche and solid block bench elevation"><span>10</span> Bench niche</button>
+        </div>
+      </aside>
+
+      <aside class="plan-proof" aria-label="Measured bathroom plan dimensions">
+        <span>OVERHEAD / SUPPLIED MEASUREMENTS</span>
+        <strong>129″ × 65″ MAIN ROOM</strong>
+        <small>40″ × 65″ SHOWER · 24″ WINDOW · 65″ WALL · 65″ + 19″ = 84″ MAX DEPTH · 96″ CEILING</small>
+      </aside>
+
+      <footer class="footer">
+        <button class="mode-toggle" type="button" aria-label="Toggle evening lighting">
+          <span class="mode-dot"></span>
+          <span class="mode-copy"><small>ATMOSPHERE</small><strong>DAYLIGHT</strong></span>
+        </button>
+        <p class="hint"><span class="mouse-icon"></span> Drag to orbit &nbsp;·&nbsp; Scroll to explore</p>
+        <p class="credits">4 × 16 GLASS BLOCKS &nbsp; / &nbsp; 89″ COUNTER &nbsp; / &nbsp; 96″ CEILING</p>
+      </footer>
+
+      <div class="loader" aria-live="polite">
+        <div class="loader-word">BATH</div>
+        <div class="loader-track"><span></span></div>
+        <p>TRACING THE ROOM</p>
+      </div>
+    </main>
+    <script type="module" src="/src/bathroom-main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,677 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" width="3000" height="2200" viewBox="0 0 3000 2200">
+<defs>
+  <pattern id="wl" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="18" height="18" fill="#777276"/><path d="M3 0V18M10 0V18M15 0V18" stroke="#969095" opacity=".35"/></pattern>
+  <pattern id="wd" width="15" height="15" patternUnits="userSpaceOnUse"><rect width="15" height="15" fill="#4f4b53"/><path d="M2 0V15M7 0V15M12 0V15" stroke="#77707a" stroke-width="1.2" opacity=".5"/></pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#cbc4bc"/><line y2="12" stroke="#8f8780" stroke-width="3"/></pattern>
+  <pattern id="stone" width="70" height="45" patternUnits="userSpaceOnUse"><rect width="70" height="45" fill="#ded4c5"/><path d="M-5 38C18 15 38 43 74 8M4 5C27 28 52-3 72 30" fill="none" stroke="#b59e8e" stroke-width="2" opacity=".45"/></pattern>
+  <linearGradient id="brass"><stop stop-color="#6f4b28"/><stop offset=".3" stop-color="#b88a52"/><stop offset=".58" stop-color="#8e6337"/><stop offset=".82" stop-color="#c39a61"/><stop offset="1" stop-color="#6d4a2b"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dy="6" stdDeviation="7" flood-opacity=".16"/></filter>
+</defs>
+<rect width="3000" height="2200" fill="#f4f0e8"/><rect x="34" y="34" width="2932" height="2132" rx="28" fill="none" stroke="#d4cbc0" stroke-width="3"/>
+<text x="118" y="82" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="820" letter-spacing="4" fill="#766e68">NICHE KITCHEN</text>
+<text x="118" y="132" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="37" font-weight="760" letter-spacing="0" fill="#332e2c">COMPREHENSIVE MEASURED PLAN</text>
+<text x="118" y="176" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="650" letter-spacing="0" fill="#766e68">All dimensions in inches · overhead plan · August 2026</text>
+<rect x="67.5" y="754.05" width="978.57" height="1284.95" rx="10" fill="#ebe5da" stroke="#d5cdc1" stroke-width="2"/>
+<rect x="565.57" y="255.26" width="469.96" height="498.79" rx="10" fill="#e4e7e1" stroke="#c8d0c5" stroke-width="2"/>
+<rect x="1036.15" y="248.44" width="13.64" height="1776.61" fill="#c8c0b5" stroke="#4f4640" stroke-width="2"/>
+<rect x="558.75" y="248.44" width="11.16" height="505.61" fill="#c8c0b5" stroke="#4f4640" stroke-width="2"/>
+<rect x="558.75" y="248.44" width="491.04" height="9.92" fill="#c8c0b5" stroke="#4f4640" stroke-width="2"/>
+<rect x="565.57" y="255.26" width="248" height="77.5" rx="5" fill="url(#wl)" stroke="#667863" stroke-width="3" filter="url(#shadow)"/>
+<text x="689.57" y="294.01" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="820" letter-spacing="0" fill="#fffdf9">48 × 15″ RETURN</text>
+<rect x="875.57" y="255.26" width="139.5" height="496" rx="5" fill="url(#wl)" stroke="#667863" stroke-width="3" filter="url(#shadow)"/>
+<line x1="875.57" y1="379.26" x2="1015.07" y2="379.26" stroke="#4b484d" stroke-width="2"/>
+<line x1="875.57" y1="503.26" x2="1015.07" y2="503.26" stroke="#4b484d" stroke-width="2"/>
+<line x1="875.57" y1="627.26" x2="1015.07" y2="627.26" stroke="#4b484d" stroke-width="2"/>
+<g><rect x="907.84" y="304.26" width="74.96" height="26" rx="13" fill="#f8f5ef" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="945.32" y="317.76" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="0" fill="#667863">24 OPEN</text>
+</g>
+<g><rect x="907.84" y="428.26" width="74.96" height="26" rx="13" fill="#f8f5ef" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="945.32" y="441.76" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="0" fill="#667863">24 SINK</text>
+</g>
+<g><rect x="896.92" y="552.26" width="96.8" height="26" rx="13" fill="#f8f5ef" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="945.32" y="565.76" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="0" fill="#667863">24 FREEZER</text>
+</g>
+<g><rect x="907.84" y="676.26" width="74.96" height="26" rx="13" fill="#f8f5ef" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="945.32" y="689.76" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="0" fill="#667863">24 OPEN</text>
+</g>
+<rect x="903.47" y="402.51" width="71.3" height="77.5" rx="12" fill="#70767b" stroke="#353b3f" stroke-width="3"/>
+<rect x="911.53" y="410.26" width="55.18" height="62" rx="9" fill="#303b42" stroke="#b4bdc1" stroke-width="2"/>
+<g><rect x="916.31" y="428.26" width="45" height="26" rx="13" fill="#70767b" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="938.81" y="441.76" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="800" letter-spacing="0" fill="#fffdf9">15″</text>
+</g>
+<rect x="1007.63" y="379.26" width="9.92" height="124" fill="#bfd3d3" stroke="#39757a" stroke-width="3"/>
+<path d="M 1012.59 441.26 L 1043.59 399.1" fill="none" stroke="#667863" stroke-width="2"/><circle cx="1012.59" cy="441.26" r="4" fill="#667863"/>
+<text x="1053.59" y="399.1" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="800" letter-spacing="0" fill="#667863">24 × 36″ WINDOW</text>
+<rect x="90.23" y="754.05" width="341" height="144.67" fill="url(#stone)" stroke="#4f4640" stroke-width="2.5"/>
+<g><rect x="208.69" y="813.88" width="104.08" height="25" rx="12.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="260.73" y="826.88" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="0" fill="#4f4640">66″ FEATURE</text>
+</g>
+<rect x="431.23" y="754.05" width="124" height="144.67" fill="url(#wl)" stroke="#4f4640" stroke-width="2.5"/>
+<g><rect x="455.75" y="813.88" width="74.96" height="25" rx="12.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="493.23" y="826.88" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="0" fill="#4f4640">24″ CAB</text>
+</g>
+<rect x="555.23" y="754.05" width="31" height="144.67" fill="url(#brass)" stroke="#4f4640" stroke-width="2.5"/>
+<g><rect x="554.73" y="813.88" width="32" height="25" rx="12.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="570.73" y="826.88" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#4f4640">6″</text>
+</g>
+<rect x="586.23" y="754.05" width="124" height="144.67" fill="#70767b" stroke="#4f4640" stroke-width="2.5"/>
+<g><rect x="607.11" y="813.88" width="82.24" height="25" rx="12.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="648.23" y="826.88" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="0" fill="#70767b">24″ OVEN</text>
+</g>
+<rect x="710.23" y="754.05" width="165.33" height="144.67" fill="#e8e4dc" stroke="#4f4640" stroke-width="2.5"/>
+<rect x="715.19" y="759.94" width="155.41" height="132.89" fill="#f4f0e8" stroke="#9d7444" stroke-width="2" stroke-dasharray="9 7"/>
+<g><rect x="744.5" y="813.88" width="96.8" height="25" rx="12.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="792.9" y="826.88" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="0" fill="#4f4640">32″ POCKET</text>
+</g>
+<rect x="875.57" y="754.05" width="139.5" height="144.67" fill="url(#hatch)" stroke="#4f4640" stroke-width="2.5"/>
+<g><rect x="896.92" y="813.88" width="96.8" height="25" rx="12.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="945.32" y="826.88" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="0" fill="#4f4640">27″ HIDDEN</text>
+</g>
+<rect x="79.9" y="754.05" width="10.33" height="144.67" fill="url(#wl)" stroke="#332e2c" stroke-width="2"/>
+<rect x="875.57" y="754.05" width="10.33" height="144.67" fill="url(#wl)" stroke="#332e2c" stroke-width="2"/>
+<line x1="794.97" y1="895.31" x2="960.51" y2="895.31" stroke="#4f4b53" stroke-width="10" stroke-linecap="round"/>
+<text x="792.9" y="797.86" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="1" fill="#a17343">OPEN POCKET TUNNEL</text>
+<rect x="885.9" y="909.05" width="144.67" height="165.33" rx="5" fill="url(#wl)" stroke="#696571" stroke-width="3" filter="url(#shadow)"/>
+<rect x="885.9" y="1074.38" width="144.67" height="775" rx="5" fill="url(#stone)" stroke="#696571" stroke-width="3" filter="url(#shadow)"/>
+<rect x="885.9" y="1849.38" width="144.67" height="165.33" rx="5" fill="url(#wl)" stroke="#696571" stroke-width="3" filter="url(#shadow)"/>
+<rect x="885.9" y="898.72" width="144.67" height="10.33" fill="url(#wl)" stroke="#332e2c" stroke-width="2"/>
+<rect x="885.9" y="2014.72" width="144.67" height="10.33" fill="url(#wl)" stroke="#332e2c" stroke-width="2"/>
+<text x="958.23" y="991.72" transform="rotate(-90 958.23 991.72)" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="820" letter-spacing="0" fill="#fffdf9">32″ FRIDGE</text>
+<text x="958.23" y="1932.05" transform="rotate(-90 958.23 1932.05)" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="820" letter-spacing="0" fill="#fffdf9">32″ MATCH</text>
+<rect x="1018.79" y="1074.38" width="14.26" height="232.5" fill="#bfd3d3" stroke="#39757a" stroke-width="3"/>
+<rect x="1018.79" y="1616.88" width="14.26" height="232.5" fill="#bfd3d3" stroke="#39757a" stroke-width="3"/>
+<text x="1008.87" y="1190.63" transform="rotate(-90 1008.87 1190.63)" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0" fill="#39757a">45″ WINDOW</text>
+<text x="1008.87" y="1733.13" transform="rotate(-90 1008.87 1733.13)" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0" fill="#39757a">45″ WINDOW</text>
+<rect x="918.97" y="1306.88" width="108.5" height="310" rx="7" fill="url(#brass)" fill-opacity=".86" stroke="#a17343" stroke-width="3" stroke-dasharray="12 7"/>
+<rect x="885.9" y="1337.88" width="144.67" height="248" rx="8" fill="#22282b" stroke="#8a9294" stroke-width="3"/>
+<g><rect x="895.23" y="1428.88" width="126" height="26" rx="13" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="958.23" y="1442.38" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="0" fill="#332e2c">48″ COOKTOP</text>
+</g>
+<g><rect x="920.72" y="1469.88" width="105" height="26" rx="13" fill="#f7ead8" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="973.22" y="1483.38" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="0" fill="#a17343">60″ HOOD</text>
+</g>
+<line x1="885.9" y1="2059.15" x2="1030.57" y2="2059.15" stroke="#696571" stroke-width="2"/>
+<line x1="885.9" y1="2049.15" x2="885.9" y2="2069.15" stroke="#696571" stroke-width="2"/>
+<line x1="1030.57" y1="2049.15" x2="1030.57" y2="2069.15" stroke="#696571" stroke-width="2"/>
+<g><rect x="866.15" y="2045.65" width="184.16" height="27" rx="13.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="958.23" y="2059.65" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="0" fill="#696571">28″ CAB / WINDOW DEPTH</text>
+</g>
+<rect x="327.9" y="1157.05" width="310" height="671.67" rx="14" fill="url(#stone)" stroke="#674f62" stroke-width="4" filter="url(#shadow)"/>
+<rect x="405.4" y="1157.05" width="232.5" height="594.17" fill="url(#wd)" stroke="#674f62" stroke-width="3"/>
+<polygon points="327.9,1157.05 405.4,1157.05 405.4,1234.55" fill="url(#wd)" stroke="#674f62" stroke-width="3"/>
+<polygon points="637.9,1828.72 637.9,1751.22 560.4,1751.22" fill="url(#wd)" stroke="#674f62" stroke-width="3"/>
+<line x1="327.9" y1="1157.05" x2="405.4" y2="1234.55" stroke="#3f3943" stroke-width="13" stroke-linecap="square"/>
+<line x1="405.4" y1="1751.22" x2="327.9" y2="1828.72" stroke="#3f3943" stroke-width="13" stroke-linecap="square"/>
+<line x1="560.4" y1="1751.22" x2="637.9" y2="1828.72" stroke="#3f3943" stroke-width="13" stroke-linecap="square"/>
+<polygon points="327.9,1828.72 405.4,1751.22 560.4,1751.22 637.9,1828.72" fill="#f4f0e8" fill-opacity=".75" stroke="#674f62" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="481.04" y="1790.38" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="840" letter-spacing="1" fill="#674f62">OPEN SEATING</text>
+<line x1="405.4" y1="1250.05" x2="637.9" y2="1250.05" stroke="#2f2a31" stroke-width="2.3"/>
+<line x1="405.4" y1="1374.05" x2="637.9" y2="1374.05" stroke="#2f2a31" stroke-width="2.3"/>
+<line x1="405.4" y1="1529.05" x2="637.9" y2="1529.05" stroke="#2f2a31" stroke-width="2.3"/>
+<line x1="405.4" y1="1653.05" x2="637.9" y2="1653.05" stroke="#2f2a31" stroke-width="2.3"/>
+<text x="614.34" y="1203.55" transform="rotate(-90 614.34 1203.55)" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="820" letter-spacing="0" fill="#fffdf9">18 BB</text>
+<text x="614.34" y="1312.05" transform="rotate(-90 614.34 1312.05)" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="820" letter-spacing="0" fill="#fffdf9">24 DW</text>
+<text x="614.34" y="1451.55" transform="rotate(-90 614.34 1451.55)" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="820" letter-spacing="0" fill="#fffdf9">30 SINK</text>
+<text x="614.34" y="1591.05" transform="rotate(-90 614.34 1591.05)" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="820" letter-spacing="0" fill="#fffdf9">24 TRASH</text>
+<text x="614.34" y="1702.13" transform="rotate(-90 614.34 1702.13)" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="820" letter-spacing="0" fill="#fffdf9">19 BB</text>
+<rect x="522.58" y="1374.05" width="96.72" height="155" rx="14" fill="#70767b" stroke="#343a3d" stroke-width="3"/>
+<rect x="531.26" y="1383.04" width="79.36" height="137.02" rx="10" fill="#2f3b41" stroke="#b6c0c3" stroke-width="2"/>
+<text x="570.94" y="1451.55" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="850" letter-spacing="0" fill="#fffdf9">30″</text>
+<text x="470.5" y="1620.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="850" letter-spacing="1" fill="#674f62">130 × 60″ STONE</text>
+<text x="520.1" y="1304.3" transform="rotate(-90 520.1 1304.3)" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="820" letter-spacing="0" fill="#fffdf9">115 × 45″ CORE</text>
+<line x1="296.9" y1="1451.55" x2="673.24" y2="1451.55" stroke="#674f62" stroke-width="2.3" stroke-dasharray="14 9"/>
+<g><rect x="387.5" y="1403.05" width="290" height="29" rx="14.5" fill="#f2eaf0" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="532.5" y="1418.05" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="0" fill="#674f62">ISLAND SINK CENTER · STATION 135″</text>
+</g>
+<line x1="675.1" y1="1461.88" x2="1050.2" y2="1461.88" stroke="#a17343" stroke-width="2.3" stroke-dasharray="14 9"/>
+<g><rect x="692.9" y="1481.38" width="324" height="29" rx="14.5" fill="#f7ead8" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="854.9" y="1496.38" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="0" fill="#a17343">HOOD · COOKTOP CENTER · STATION 137″</text>
+</g>
+<line x1="685.64" y1="1451.55" x2="685.64" y2="1461.88" stroke="#a17343" stroke-width="2"/>
+<line x1="675.64" y1="1451.55" x2="695.64" y2="1451.55" stroke="#a17343" stroke-width="2"/>
+<line x1="675.64" y1="1461.88" x2="695.64" y2="1461.88" stroke="#a17343" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 685.64 1456.72)"><rect x="-39.72" y="-12.5" width="79.44" height="25" rx="12.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" fill="#a17343">2″ OFFSET</text></g>
+<rect x="371.3" y="898.72" width="257.3" height="258.33" rx="12" fill="#39757a" fill-opacity=".08" stroke="#39757a" stroke-width="2" stroke-dasharray="12 8"/>
+<line x1="482.9" y1="898.72" x2="482.9" y2="1157.05" stroke="#39757a" stroke-width="3"/>
+<line x1="472.9" y1="898.72" x2="492.9" y2="898.72" stroke="#39757a" stroke-width="3"/>
+<line x1="472.9" y1="1157.05" x2="492.9" y2="1157.05" stroke="#39757a" stroke-width="3"/>
+<g transform="matrix(0 -1 1 0 482.9 1027.88)"><rect x="-78.64" y="-15.5" width="157.28" height="31" rx="15.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="800" fill="#39757a">50″ OVEN AISLE</text></g>
+<rect x="637.9" y="1357" width="248" height="189.1" rx="12" fill="#39757a" fill-opacity=".075" stroke="#39757a" stroke-width="2" stroke-dasharray="12 8"/>
+<line x1="637.9" y1="1461.88" x2="885.9" y2="1461.88" stroke="#39757a" stroke-width="3"/>
+<line x1="637.9" y1="1451.88" x2="637.9" y2="1471.88" stroke="#39757a" stroke-width="3"/>
+<line x1="885.9" y1="1451.88" x2="885.9" y2="1471.88" stroke="#39757a" stroke-width="3"/>
+<g><rect x="683.26" y="1477.38" width="157.28" height="31" rx="15.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="761.9" y="1493.38" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="0" fill="#39757a">48″ COOK CLEAR</text>
+</g>
+<text x="761.9" y="1399.16" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="820" letter-spacing="0.7" fill="#39757a">WORKING EDGE → COOK-WALL FRONT</text>
+<line x1="1065.7" y1="1074.38" x2="1065.7" y2="1306.88" stroke="#a17343" stroke-width="2"/>
+<line x1="1055.7" y1="1074.38" x2="1075.7" y2="1074.38" stroke="#a17343" stroke-width="2"/>
+<line x1="1055.7" y1="1306.88" x2="1075.7" y2="1306.88" stroke="#a17343" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 1065.7 1190.63)"><rect x="-51.2" y="-14" width="102.4" height="28" rx="14" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="800" fill="#a17343">45″ WINDOW</text></g>
+<line x1="1065.7" y1="1306.88" x2="1065.7" y2="1616.88" stroke="#a17343" stroke-width="2"/>
+<line x1="1055.7" y1="1306.88" x2="1075.7" y2="1306.88" stroke="#a17343" stroke-width="2"/>
+<line x1="1055.7" y1="1616.88" x2="1075.7" y2="1616.88" stroke="#a17343" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 1065.7 1461.88)"><rect x="-43.36" y="-14" width="86.72" height="28" rx="14" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="800" fill="#a17343">60″ HOOD</text></g>
+<line x1="1065.7" y1="1616.88" x2="1065.7" y2="1849.38" stroke="#a17343" stroke-width="2"/>
+<line x1="1055.7" y1="1616.88" x2="1075.7" y2="1616.88" stroke="#a17343" stroke-width="2"/>
+<line x1="1055.7" y1="1849.38" x2="1075.7" y2="1849.38" stroke="#a17343" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 1065.7 1733.13)"><rect x="-51.2" y="-14" width="102.4" height="28" rx="14" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="800" fill="#a17343">45″ WINDOW</text></g>
+<line x1="1109.1" y1="909.05" x2="1109.1" y2="1074.38" stroke="#696571" stroke-width="2"/>
+<line x1="1099.1" y1="909.05" x2="1119.1" y2="909.05" stroke="#696571" stroke-width="2"/>
+<line x1="1099.1" y1="1074.38" x2="1119.1" y2="1074.38" stroke="#696571" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 1109.1 991.72)"><rect x="-54" y="-14.5" width="108" height="29" rx="14.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="800" fill="#696571">32″ FRIDGE</text></g>
+<line x1="1109.1" y1="1074.38" x2="1109.1" y2="1849.38" stroke="#696571" stroke-width="2"/>
+<line x1="1099.1" y1="1074.38" x2="1119.1" y2="1074.38" stroke="#696571" stroke-width="2"/>
+<line x1="1099.1" y1="1849.38" x2="1119.1" y2="1849.38" stroke="#696571" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 1109.1 1461.88)"><rect x="-87.6" y="-14.5" width="175.2" height="29" rx="14.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="800" fill="#696571">150″ COUNTER NICHE</text></g>
+<line x1="1109.1" y1="1849.38" x2="1109.1" y2="2014.72" stroke="#696571" stroke-width="2"/>
+<line x1="1099.1" y1="1849.38" x2="1119.1" y2="1849.38" stroke="#696571" stroke-width="2"/>
+<line x1="1099.1" y1="2014.72" x2="1119.1" y2="2014.72" stroke="#696571" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 1109.1 1932.05)"><rect x="-75" y="-14.5" width="150" height="29" rx="14.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="800" fill="#696571">32″ MATCH TOWER</text></g>
+<line x1="1146.3" y1="754.05" x2="1146.3" y2="898.72" stroke="#4f4640" stroke-width="2"/>
+<line x1="1136.3" y1="754.05" x2="1156.3" y2="754.05" stroke="#4f4640" stroke-width="2"/>
+<line x1="1136.3" y1="898.72" x2="1156.3" y2="898.72" stroke="#4f4640" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 1146.3 826.38)"><rect x="-66.88" y="-14" width="133.76" height="28" rx="14" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="800" fill="#4f4640">28″ OVEN DEPTH</text></g>
+<line x1="1146.3" y1="898.72" x2="1146.3" y2="909.05" stroke="#4f4640" stroke-width="2"/>
+<line x1="1136.3" y1="898.72" x2="1156.3" y2="898.72" stroke="#4f4640" stroke-width="2"/>
+<line x1="1136.3" y1="909.05" x2="1156.3" y2="909.05" stroke="#4f4640" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 1146.3 903.88)"><rect x="-58.2" y="-12.5" width="116.4" height="25" rx="12.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" fill="#4f4640">2″ CORNER FRAME</text></g>
+<line x1="1171.1" y1="909.05" x2="1171.1" y2="2014.72" stroke="#4f4640" stroke-width="2"/>
+<line x1="1161.1" y1="909.05" x2="1181.1" y2="909.05" stroke="#4f4640" stroke-width="2"/>
+<line x1="1161.1" y1="2014.72" x2="1181.1" y2="2014.72" stroke="#4f4640" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 1171.1 1461.88)"><rect x="-96" y="-14.5" width="192" height="29" rx="14.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="800" fill="#4f4640">214″ COOK MODULE RUN</text></g>
+<line x1="1195.9" y1="898.72" x2="1195.9" y2="2014.72" stroke="#4f4640" stroke-width="3"/>
+<line x1="1185.9" y1="898.72" x2="1205.9" y2="898.72" stroke="#4f4640" stroke-width="3"/>
+<line x1="1185.9" y1="2014.72" x2="1205.9" y2="2014.72" stroke="#4f4640" stroke-width="3"/>
+<g transform="matrix(0 -1 1 0 1195.9 1456.72)"><rect x="-102.16" y="-14" width="204.32" height="28" rx="14" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="800" fill="#4f4640">216″ WALL + INNER FRAME</text></g>
+<line x1="1220.7" y1="898.72" x2="1220.7" y2="2025.05" stroke="#4f4640" stroke-width="3"/>
+<line x1="1210.7" y1="898.72" x2="1230.7" y2="898.72" stroke="#4f4640" stroke-width="3"/>
+<line x1="1210.7" y1="2025.05" x2="1230.7" y2="2025.05" stroke="#4f4640" stroke-width="3"/>
+<g transform="matrix(0 -1 1 0 1220.7 1461.88)"><rect x="-75" y="-14.5" width="150" height="29" rx="14.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="800" fill="#4f4640">218″ FULL FRAME</text></g>
+<line x1="1245.5" y1="754.05" x2="1245.5" y2="2014.72" stroke="#4f4640" stroke-width="3"/>
+<line x1="1235.5" y1="754.05" x2="1255.5" y2="754.05" stroke="#4f4640" stroke-width="3"/>
+<line x1="1235.5" y1="2014.72" x2="1255.5" y2="2014.72" stroke="#4f4640" stroke-width="3"/>
+<g transform="matrix(0 -1 1 0 1245.5 1384.38)"><rect x="-87.6" y="-14.5" width="175.2" height="29" rx="14.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="800" fill="#4f4640">244″ REAR → MODULE</text></g>
+<line x1="1270.3" y1="754.05" x2="1270.3" y2="2025.05" stroke="#4f4640" stroke-width="3"/>
+<line x1="1260.3" y1="754.05" x2="1280.3" y2="754.05" stroke="#4f4640" stroke-width="3"/>
+<line x1="1260.3" y1="2025.05" x2="1280.3" y2="2025.05" stroke="#4f4640" stroke-width="3"/>
+<g transform="matrix(0 -1 1 0 1270.3 1389.55)"><rect x="-83.4" y="-14.5" width="166.8" height="29" rx="14.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="800" fill="#4f4640">246″ REAR → OUTER</text></g>
+<line x1="90.23" y1="934.68" x2="431.23" y2="934.68" stroke="#696571" stroke-width="2"/>
+<line x1="90.23" y1="924.68" x2="90.23" y2="944.68" stroke="#696571" stroke-width="2"/>
+<line x1="431.23" y1="924.68" x2="431.23" y2="944.68" stroke="#696571" stroke-width="2"/>
+<g><rect x="211.77" y="921.68" width="97.92" height="26" rx="13" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="260.73" y="935.18" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="800" letter-spacing="0" fill="#696571">66″ FEATURE</text>
+</g>
+<line x1="431.23" y1="934.68" x2="555.23" y2="934.68" stroke="#696571" stroke-width="2"/>
+<line x1="431.23" y1="924.68" x2="431.23" y2="944.68" stroke="#696571" stroke-width="2"/>
+<line x1="555.23" y1="924.68" x2="555.23" y2="944.68" stroke="#696571" stroke-width="2"/>
+<g><rect x="444.27" y="921.68" width="97.92" height="26" rx="13" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="493.23" y="935.18" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="800" letter-spacing="0" fill="#696571">24″ CABINET</text>
+</g>
+<line x1="555.23" y1="934.68" x2="586.23" y2="934.68" stroke="#a17343" stroke-width="2"/>
+<line x1="555.23" y1="924.68" x2="555.23" y2="944.68" stroke="#a17343" stroke-width="2"/>
+<line x1="586.23" y1="924.68" x2="586.23" y2="944.68" stroke="#a17343" stroke-width="2"/>
+<g><rect x="546.73" y="922.68" width="48" height="24" rx="12" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="570.73" y="935.18" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="0" fill="#a17343">6″</text>
+</g>
+<line x1="586.23" y1="934.68" x2="710.23" y2="934.68" stroke="#a17343" stroke-width="2"/>
+<line x1="586.23" y1="924.68" x2="586.23" y2="944.68" stroke="#a17343" stroke-width="2"/>
+<line x1="710.23" y1="924.68" x2="710.23" y2="944.68" stroke="#a17343" stroke-width="2"/>
+<g><rect x="609.35" y="921.68" width="77.76" height="26" rx="13" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="648.23" y="935.18" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="800" letter-spacing="0" fill="#a17343">24″ OVEN</text>
+</g>
+<line x1="710.23" y1="934.68" x2="875.57" y2="934.68" stroke="#696571" stroke-width="2"/>
+<line x1="710.23" y1="924.68" x2="710.23" y2="944.68" stroke="#696571" stroke-width="2"/>
+<line x1="875.57" y1="924.68" x2="875.57" y2="944.68" stroke="#696571" stroke-width="2"/>
+<g><rect x="747.3" y="921.68" width="91.2" height="26" rx="13" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="792.9" y="935.18" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="800" letter-spacing="0" fill="#696571">32″ POCKET</text>
+</g>
+<line x1="875.57" y1="934.68" x2="1015.07" y2="934.68" stroke="#696571" stroke-width="2"/>
+<line x1="875.57" y1="924.68" x2="875.57" y2="944.68" stroke="#696571" stroke-width="2"/>
+<line x1="1015.07" y1="924.68" x2="1015.07" y2="944.68" stroke="#696571" stroke-width="2"/>
+<g><rect x="899.72" y="921.68" width="91.2" height="26" rx="13" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="945.32" y="935.18" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="800" letter-spacing="0" fill="#696571">27″ HIDDEN</text>
+</g>
+<line x1="90.23" y1="963.2" x2="710.23" y2="963.2" stroke="#696571" stroke-width="2"/>
+<line x1="90.23" y1="953.2" x2="90.23" y2="973.2" stroke="#696571" stroke-width="2"/>
+<line x1="710.23" y1="953.2" x2="710.23" y2="973.2" stroke="#696571" stroke-width="2"/>
+<g><rect x="321.59" y="949.2" width="157.28" height="28" rx="14" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="400.23" y="963.7" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="800" letter-spacing="0" fill="#696571">120″ TO DOOR LEFT</text>
+</g>
+<line x1="885.9" y1="963.2" x2="1015.07" y2="963.2" stroke="#4f4640" stroke-width="2"/>
+<line x1="885.9" y1="953.2" x2="885.9" y2="973.2" stroke="#4f4640" stroke-width="2"/>
+<line x1="1015.07" y1="953.2" x2="1015.07" y2="973.2" stroke="#4f4640" stroke-width="2"/>
+<g><rect x="870.72" y="950.7" width="159.52" height="25" rx="12.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="950.48" y="963.7" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#4f4640">25″ PHYSICAL OCCLUSION</text>
+</g>
+<line x1="90.23" y1="991.72" x2="875.57" y2="991.72" stroke="#a17343" stroke-width="3"/>
+<line x1="90.23" y1="981.72" x2="90.23" y2="1001.72" stroke="#a17343" stroke-width="3"/>
+<line x1="875.57" y1="981.72" x2="875.57" y2="1001.72" stroke="#a17343" stroke-width="3"/>
+<g><rect x="399.5" y="977.22" width="166.8" height="29" rx="14.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="482.9" y="992.22" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="800" letter-spacing="0" fill="#a17343">152″ VISIBLE FACE</text>
+</g>
+<line x1="79.9" y1="1020.24" x2="885.9" y2="1020.24" stroke="#4f4640" stroke-width="3"/>
+<line x1="79.9" y1="1010.24" x2="79.9" y2="1030.24" stroke="#4f4640" stroke-width="3"/>
+<line x1="885.9" y1="1010.24" x2="885.9" y2="1030.24" stroke="#4f4640" stroke-width="3"/>
+<g><rect x="361.14" y="1006.24" width="243.52" height="28" rx="14" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="482.9" y="1020.74" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="800" letter-spacing="0" fill="#4f4640">156″ VISIBLE FRAMED ENVELOPE</text>
+</g>
+<line x1="90.23" y1="1048.76" x2="1015.07" y2="1048.76" stroke="#4f4640" stroke-width="3"/>
+<line x1="90.23" y1="1038.76" x2="90.23" y2="1058.76" stroke="#4f4640" stroke-width="3"/>
+<line x1="1015.07" y1="1038.76" x2="1015.07" y2="1058.76" stroke="#4f4640" stroke-width="3"/>
+<g><rect x="465.05" y="1034.26" width="175.2" height="29" rx="14.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="552.65" y="1049.26" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="800" letter-spacing="0" fill="#4f4640">179″ FACE + HIDDEN</text>
+</g>
+<line x1="261.56" y1="1157.05" x2="261.56" y2="1828.72" stroke="#674f62" stroke-width="3"/>
+<line x1="251.56" y1="1157.05" x2="271.56" y2="1157.05" stroke="#674f62" stroke-width="3"/>
+<line x1="251.56" y1="1828.72" x2="271.56" y2="1828.72" stroke="#674f62" stroke-width="3"/>
+<g transform="matrix(0 -1 1 0 261.56 1492.88)"><rect x="-64.36" y="-15.5" width="128.72" height="31" rx="15.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="800" fill="#674f62">130″ ISLAND</text></g>
+<line x1="298.76" y1="1234.55" x2="298.76" y2="1751.22" stroke="#674f62" stroke-width="2"/>
+<line x1="288.76" y1="1234.55" x2="308.76" y2="1234.55" stroke="#674f62" stroke-width="2"/>
+<line x1="288.76" y1="1751.22" x2="308.76" y2="1751.22" stroke="#674f62" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 298.76 1492.88)"><rect x="-103" y="-13.5" width="206" height="27" rx="13.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" fill="#674f62">100″ STRAIGHT FLUTED FACE</text></g>
+<line x1="327.9" y1="1857.96" x2="637.9" y2="1857.96" stroke="#674f62" stroke-width="3"/>
+<line x1="327.9" y1="1847.96" x2="327.9" y2="1867.96" stroke="#674f62" stroke-width="3"/>
+<line x1="637.9" y1="1847.96" x2="637.9" y2="1867.96" stroke="#674f62" stroke-width="3"/>
+<g><rect x="430.58" y="1842.96" width="104.64" height="30" rx="15" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="482.9" y="1858.46" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="800" letter-spacing="0" fill="#674f62">60″ STONE</text>
+</g>
+<line x1="327.9" y1="1120.16" x2="405.4" y2="1120.16" stroke="#674f62" stroke-width="2"/>
+<line x1="327.9" y1="1110.16" x2="327.9" y2="1130.16" stroke="#674f62" stroke-width="2"/>
+<line x1="405.4" y1="1110.16" x2="405.4" y2="1130.16" stroke="#674f62" stroke-width="2"/>
+<g><rect x="310.97" y="1106.66" width="111.36" height="27" rx="13.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="366.65" y="1120.66" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="0" fill="#674f62">15″ OVERHANG</text>
+</g>
+<line x1="405.4" y1="1120.16" x2="637.9" y2="1120.16" stroke="#674f62" stroke-width="2"/>
+<line x1="405.4" y1="1110.16" x2="405.4" y2="1130.16" stroke="#674f62" stroke-width="2"/>
+<line x1="637.9" y1="1110.16" x2="637.9" y2="1130.16" stroke="#674f62" stroke-width="2"/>
+<g><rect x="478.29" y="1106.16" width="86.72" height="28" rx="14" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="521.65" y="1120.66" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="800" letter-spacing="0" fill="#674f62">45″ CORE</text>
+</g>
+<line x1="664.56" y1="1157.05" x2="664.56" y2="1751.22" stroke="#674f62" stroke-width="2"/>
+<line x1="654.56" y1="1157.05" x2="674.56" y2="1157.05" stroke="#674f62" stroke-width="2"/>
+<line x1="654.56" y1="1751.22" x2="674.56" y2="1751.22" stroke="#674f62" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 664.56 1454.13)"><rect x="-78.64" y="-14" width="157.28" height="28" rx="14" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="800" fill="#674f62">115″ CABINET CORE</text></g>
+<line x1="698.04" y1="1828.72" x2="698.04" y2="2014.72" stroke="#39757a" stroke-width="2"/>
+<line x1="688.04" y1="1828.72" x2="708.04" y2="1828.72" stroke="#39757a" stroke-width="2"/>
+<line x1="688.04" y1="2014.72" x2="708.04" y2="2014.72" stroke="#39757a" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 698.04 1921.72)"><rect x="-73.88" y="-13.5" width="147.76" height="27" rx="13.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" fill="#39757a">36″ TO MODULE END</text></g>
+<line x1="724.08" y1="1828.72" x2="724.08" y2="2025.05" stroke="#39757a" stroke-width="2"/>
+<line x1="714.08" y1="1828.72" x2="734.08" y2="1828.72" stroke="#39757a" stroke-width="2"/>
+<line x1="714.08" y1="2025.05" x2="734.08" y2="2025.05" stroke="#39757a" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 724.08 1926.88)"><rect x="-77.52" y="-13.5" width="155.04" height="27" rx="13.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" fill="#39757a">38″ TO OUTER FRAME</text></g>
+<line x1="492.2" y1="1751.22" x2="492.2" y2="1828.72" stroke="#674f62" stroke-width="2"/>
+<line x1="482.2" y1="1751.22" x2="502.2" y2="1751.22" stroke="#674f62" stroke-width="2"/>
+<line x1="482.2" y1="1828.72" x2="502.2" y2="1828.72" stroke="#674f62" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 492.2 1789.97)"><rect x="-65.76" y="-13" width="131.52" height="26" rx="13" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="800" fill="#674f62">15″ END OVERHANG</text></g>
+<line x1="405.4" y1="1770.54" x2="560.4" y2="1770.54" stroke="#674f62" stroke-width="2"/>
+<line x1="405.4" y1="1760.54" x2="405.4" y2="1780.54" stroke="#674f62" stroke-width="2"/>
+<line x1="560.4" y1="1760.54" x2="560.4" y2="1780.54" stroke="#674f62" stroke-width="2"/>
+<g><rect x="430.58" y="1757.54" width="104.64" height="26" rx="13" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="482.9" y="1771.04" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="800" letter-spacing="0" fill="#674f62">30″ END FACE</text>
+</g>
+<path d="M 327.9 1157.05 L 296.9 1082.96" fill="none" stroke="#674f62" stroke-width="2"/><circle cx="327.9" cy="1157.05" r="4" fill="#674f62"/>
+<text x="306.9" y="1082.96" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="800" letter-spacing="0" fill="#674f62">3 × 15″ MITERS · 21¼″ FACE · 1¼″ THK</text>
+<line x1="484.97" y1="255.26" x2="484.97" y2="751.26" stroke="#667863" stroke-width="3"/>
+<line x1="474.97" y1="255.26" x2="494.97" y2="255.26" stroke="#667863" stroke-width="3"/>
+<line x1="474.97" y1="751.26" x2="494.97" y2="751.26" stroke="#667863" stroke-width="3"/>
+<g transform="matrix(0 -1 1 0 484.97 503.26)"><rect x="-70.8" y="-14.5" width="141.6" height="29" rx="14.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="800" fill="#667863">96″ PANTRY RUN</text></g>
+<line x1="524.03" y1="255.26" x2="524.03" y2="379.26" stroke="#667863" stroke-width="2"/>
+<line x1="514.03" y1="255.26" x2="534.03" y2="255.26" stroke="#667863" stroke-width="2"/>
+<line x1="514.03" y1="379.26" x2="534.03" y2="379.26" stroke="#667863" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 524.03 317.26)"><rect x="-38.88" y="-13" width="77.76" height="26" rx="13" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="800" fill="#667863">24″ OPEN</text></g>
+<line x1="524.03" y1="379.26" x2="524.03" y2="503.26" stroke="#667863" stroke-width="2"/>
+<line x1="514.03" y1="379.26" x2="534.03" y2="379.26" stroke="#667863" stroke-width="2"/>
+<line x1="514.03" y1="503.26" x2="534.03" y2="503.26" stroke="#667863" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 524.03 441.26)"><rect x="-38.88" y="-13" width="77.76" height="26" rx="13" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="800" fill="#667863">24″ SINK</text></g>
+<line x1="524.03" y1="503.26" x2="524.03" y2="627.26" stroke="#667863" stroke-width="2"/>
+<line x1="514.03" y1="503.26" x2="534.03" y2="503.26" stroke="#667863" stroke-width="2"/>
+<line x1="514.03" y1="627.26" x2="534.03" y2="627.26" stroke="#667863" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 524.03 565.26)"><rect x="-48.96" y="-13" width="97.92" height="26" rx="13" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="800" fill="#667863">24″ FREEZER</text></g>
+<line x1="524.03" y1="627.26" x2="524.03" y2="751.26" stroke="#667863" stroke-width="2"/>
+<line x1="514.03" y1="627.26" x2="534.03" y2="627.26" stroke="#667863" stroke-width="2"/>
+<line x1="514.03" y1="751.26" x2="534.03" y2="751.26" stroke="#667863" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 524.03 689.26)"><rect x="-38.88" y="-13" width="77.76" height="26" rx="13" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="800" fill="#667863">24″ OPEN</text></g>
+<line x1="565.57" y1="591.3" x2="875.57" y2="591.3" stroke="#667863" stroke-width="3"/>
+<line x1="565.57" y1="581.3" x2="565.57" y2="601.3" stroke="#667863" stroke-width="3"/>
+<line x1="875.57" y1="581.3" x2="875.57" y2="601.3" stroke="#667863" stroke-width="3"/>
+<g><rect x="645.57" y="576.8" width="150" height="29" rx="14.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="720.57" y="591.8" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="800" letter-spacing="0" fill="#667863">60″ CLEAR AISLE</text>
+</g>
+<line x1="875.57" y1="591.3" x2="1015.07" y2="591.3" stroke="#667863" stroke-width="2"/>
+<line x1="875.57" y1="581.3" x2="875.57" y2="601.3" stroke="#667863" stroke-width="2"/>
+<line x1="1015.07" y1="581.3" x2="1015.07" y2="601.3" stroke="#667863" stroke-width="2"/>
+<g><rect x="893.28" y="577.8" width="104.08" height="27" rx="13.5" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="945.32" y="591.8" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="0" fill="#667863">27″ CABINET</text>
+</g>
+<line x1="565.57" y1="227.36" x2="813.57" y2="227.36" stroke="#667863" stroke-width="2"/>
+<line x1="565.57" y1="217.36" x2="565.57" y2="237.36" stroke="#667863" stroke-width="2"/>
+<line x1="813.57" y1="217.36" x2="813.57" y2="237.36" stroke="#667863" stroke-width="2"/>
+<g><rect x="638.37" y="213.36" width="102.4" height="28" rx="14" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="689.57" y="227.86" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="800" letter-spacing="0" fill="#667863">48″ RETURN</text>
+</g>
+<line x1="834.03" y1="255.26" x2="834.03" y2="332.76" stroke="#667863" stroke-width="2"/>
+<line x1="824.03" y1="255.26" x2="844.03" y2="255.26" stroke="#667863" stroke-width="2"/>
+<line x1="824.03" y1="332.76" x2="844.03" y2="332.76" stroke="#667863" stroke-width="2"/>
+<g transform="matrix(0 -1 1 0 834.03 294.01)"><rect x="-38.88" y="-13" width="77.76" height="26" rx="13" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="800" fill="#667863">15″ DEEP</text></g>
+<line x1="710.23" y1="884.56" x2="875.57" y2="884.56" stroke="#a17343" stroke-width="2"/>
+<line x1="710.23" y1="874.56" x2="710.23" y2="894.56" stroke="#a17343" stroke-width="2"/>
+<line x1="875.57" y1="874.56" x2="875.57" y2="894.56" stroke="#a17343" stroke-width="2"/>
+<g><rect x="718.18" y="870.56" width="149.44" height="28" rx="14" fill="#fffdf9" fill-opacity=".97" stroke="none" stroke-width="1.4"/>
+<text x="792.9" y="885.06" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="800" letter-spacing="0" fill="#a17343">32″ CLEAR POCKET</text>
+</g>
+<line x1="185" y1="2095" x2="433" y2="2095" stroke="#332e2c" stroke-width="5"/>
+<line x1="185" y1="2085" x2="185" y2="2105" stroke="#332e2c" stroke-width="3"/>
+<line x1="247" y1="2085" x2="247" y2="2105" stroke="#332e2c" stroke-width="3"/>
+<line x1="309" y1="2085" x2="309" y2="2105" stroke="#332e2c" stroke-width="3"/>
+<line x1="371" y1="2085" x2="371" y2="2105" stroke="#332e2c" stroke-width="3"/>
+<line x1="433" y1="2085" x2="433" y2="2105" stroke="#332e2c" stroke-width="3"/>
+<text x="185" y="2070" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">0</text>
+<text x="309" y="2070" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">2′</text>
+<text x="433" y="2070" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">4′</text>
+<text x="309" y="2125" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="820" letter-spacing="1" fill="#766e68">GRAPHIC SCALE</text>
+<rect x="1370" y="118" width="1490" height="1964" rx="30" fill="#ebe6de" stroke="#d1c7bc" stroke-width="3"/>
+<text x="1435" y="188" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="820" letter-spacing="3" fill="#766e68">DIMENSION REGISTER</text>
+<text x="1435" y="244" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="760" letter-spacing="0" fill="#332e2c">THE REQUESTED LAYOUT, RESOLVED</text>
+<rect x="1435" y="298" width="325" height="130" rx="20" fill="#faf7f1" stroke="#a17343" stroke-width="3"/>
+<text x="1597.5" y="344" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="850" letter-spacing="0" fill="#a17343">152 / 156″</text>
+<text x="1597.5" y="390" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="820" letter-spacing="1.5" fill="#332e2c">OVEN FACE / FRAME</text>
+<rect x="1778" y="298" width="325" height="130" rx="20" fill="#faf7f1" stroke="#4f4640" stroke-width="3"/>
+<text x="1940.5" y="344" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="850" letter-spacing="0" fill="#4f4640">216 / 218″</text>
+<text x="1940.5" y="390" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="820" letter-spacing="1.5" fill="#332e2c">COOK WALL / FRAME</text>
+<rect x="2121" y="298" width="325" height="130" rx="20" fill="#faf7f1" stroke="#674f62" stroke-width="3"/>
+<text x="2283.5" y="344" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="850" letter-spacing="0" fill="#674f62">130 × 60″</text>
+<text x="2283.5" y="390" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="820" letter-spacing="1.5" fill="#332e2c">ISLAND TOP</text>
+<rect x="2464" y="298" width="325" height="130" rx="20" fill="#faf7f1" stroke="#39757a" stroke-width="3"/>
+<text x="2626.5" y="344" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="850" letter-spacing="0" fill="#39757a">50 / 48″</text>
+<text x="2626.5" y="390" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="820" letter-spacing="1.5" fill="#332e2c">OVEN / COOK CLEAR</text>
+<rect x="1435" y="462" width="1360" height="118" rx="18" fill="#e1ece9" stroke="#39757a" stroke-width="2.5"/>
+<text x="1466" y="501" text-anchor="start" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="720" fill="#39757a">
+<tspan x="1466" dy="0">OVEN AISLE is 50″ from finished face to island; COOK CLEAR remains 48″.</tspan>
+<tspan x="1466" dy="34">Oven wall: 152″ visible face · 156″ framed · 179″ including hidden continuation.</tspan>
+</text>
+<text x="1435" y="637" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="820" letter-spacing="2" fill="#4f4640">COOK / ISLAND STATION SCHEDULE</text>
+<g><rect x="1447" y="660.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="671.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#39757a">0″</text>
+</g>
+<text x="1529" y="671" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">Back of oven-wall cabinetry</text>
+<rect x="1435" y="689" width="690" height="28" rx="8" fill="#eee9e1"/>
+<g><rect x="1447" y="692.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="703.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#39757a">28″</text>
+</g>
+<text x="1529" y="703" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">Finished oven face; inner frame starts</text>
+<g><rect x="1447" y="724.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="735.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#39757a">30″</text>
+</g>
+<text x="1529" y="735" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">Cook modules begin</text>
+<rect x="1435" y="753" width="690" height="28" rx="8" fill="#eee9e1"/>
+<g><rect x="1447" y="756.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="767.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#39757a">62″</text>
+</g>
+<text x="1529" y="767" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">Left 32″ refrigerator ends; counter begins</text>
+<g><rect x="1447" y="788.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="799.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#39757a">78″</text>
+</g>
+<text x="1529" y="799" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">Island left short edge begins</text>
+<rect x="1435" y="817" width="690" height="28" rx="8" fill="#eee9e1"/>
+<g><rect x="1447" y="820.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="831.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#39757a">107″</text>
+</g>
+<text x="1529" y="831" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">Left 45″ window ends; hood begins</text>
+<g><rect x="1447" y="852.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="863.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#39757a">113″</text>
+</g>
+<text x="1529" y="863" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">48″ cooktop begins</text>
+<rect x="1435" y="881" width="690" height="28" rx="8" fill="#eee9e1"/>
+<g><rect x="1447" y="884.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="895.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#39757a">135″</text>
+</g>
+<text x="1529" y="895" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">Island sink centerline</text>
+<g><rect x="1447" y="916.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="927.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#39757a">137″</text>
+</g>
+<text x="1529" y="927" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">Hood + cooktop centerline</text>
+<rect x="1435" y="945" width="690" height="28" rx="8" fill="#eee9e1"/>
+<g><rect x="1447" y="948.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="959.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#39757a">161″</text>
+</g>
+<text x="1529" y="959" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">48″ cooktop ends</text>
+<g><rect x="1447" y="980.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="991.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#39757a">167″</text>
+</g>
+<text x="1529" y="991" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">Hood ends; right 45″ window begins</text>
+<rect x="1435" y="1009" width="690" height="28" rx="8" fill="#eee9e1"/>
+<g><rect x="1447" y="1012.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="1023.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#39757a">193″</text>
+</g>
+<text x="1529" y="1023" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">115″ island cabinet core ends</text>
+<g><rect x="1447" y="1044.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="1055.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#39757a">208″</text>
+</g>
+<text x="1529" y="1055" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">130″ island stone ends</text>
+<rect x="1435" y="1073" width="690" height="28" rx="8" fill="#eee9e1"/>
+<g><rect x="1447" y="1076.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="1087.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#39757a">212″</text>
+</g>
+<text x="1529" y="1087" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">Counter ends; right 32″ matched tower begins</text>
+<g><rect x="1447" y="1108.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="1119.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#39757a">244″</text>
+</g>
+<text x="1529" y="1119" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">Cook module endpoint</text>
+<rect x="1435" y="1137" width="690" height="28" rx="8" fill="#eee9e1"/>
+<g><rect x="1447" y="1140.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="1151.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#39757a">246″</text>
+</g>
+<text x="1529" y="1151" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">Outer fluted frame endpoint</text>
+<text x="1435" y="1192" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="820" letter-spacing="2" fill="#a17343">OVEN-WALL FACE STATIONS</text>
+<g><rect x="1447" y="1215.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="1226.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#a17343">−2″</text>
+</g>
+<text x="1529" y="1226" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">Left additive frame outer edge</text>
+<rect x="1435" y="1243" width="690" height="28" rx="8" fill="#eee9e1"/>
+<g><rect x="1447" y="1246.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="1257.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#a17343">0″</text>
+</g>
+<text x="1529" y="1257" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">152″ visible face starts</text>
+<g><rect x="1447" y="1277.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="1288.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#a17343">66″</text>
+</g>
+<text x="1529" y="1288" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">Feature bay ends</text>
+<rect x="1435" y="1305" width="690" height="28" rx="8" fill="#eee9e1"/>
+<g><rect x="1447" y="1308.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="1319.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#a17343">90″</text>
+</g>
+<text x="1529" y="1319" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">24″ walnut cabinet ends</text>
+<g><rect x="1447" y="1339.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="1350.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#a17343">96″</text>
+</g>
+<text x="1529" y="1350" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">6″ brass shelf column ends</text>
+<rect x="1435" y="1367" width="690" height="28" rx="8" fill="#eee9e1"/>
+<g><rect x="1447" y="1370.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="1381.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#a17343">120″</text>
+</g>
+<text x="1529" y="1381" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">24″ oven ends; pocket door starts</text>
+<g><rect x="1447" y="1401.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="1412.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#a17343">152″</text>
+</g>
+<text x="1529" y="1412" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">32″ door and visible face end</text>
+<rect x="1435" y="1429" width="690" height="28" rx="8" fill="#eee9e1"/>
+<g><rect x="1447" y="1432.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="1443.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#a17343">154″</text>
+</g>
+<text x="1529" y="1443" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">Right frame outer; 156″ framed envelope</text>
+<g><rect x="1447" y="1463.5" width="68" height="21" rx="10.5" fill="#faf7f1" fill-opacity=".97" stroke="#d3cbc1" stroke-width="1.4"/>
+<text x="1481" y="1474.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="0" fill="#a17343">179″</text>
+</g>
+<text x="1529" y="1474" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing="0" fill="#332e2c">Hidden continuation ends; 25″ physical</text>
+<text x="2175" y="637" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="820" letter-spacing="2" fill="#a17343">APPLIANCE &amp; OPENING SCHEDULE</text>
+<text x="2183" y="682" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Cooktop</text>
+<text x="2757" y="682" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#a17343">48″ W · CENTERED</text>
+<line x1="2183" y1="702" x2="2757" y2="702" stroke="#d6cec4"/>
+<rect x="2175" y="708" width="590" height="40" rx="8" fill="#eee9e1"/>
+<text x="2183" y="728" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Patinated-brass hood</text>
+<text x="2757" y="728" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#a17343">60″ W · 21″ D</text>
+<line x1="2183" y1="748" x2="2757" y2="748" stroke="#d6cec4"/>
+<text x="2183" y="774" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Cook-wall windows</text>
+<text x="2757" y="774" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#a17343">2 × 45″ W · 28″ DEEP</text>
+<line x1="2183" y1="794" x2="2757" y2="794" stroke="#d6cec4"/>
+<rect x="2175" y="800" width="590" height="40" rx="8" fill="#eee9e1"/>
+<text x="2183" y="820" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Flanking tower modules</text>
+<text x="2757" y="820" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#a17343">2 × 32″ W · 28″ D · MATCHED</text>
+<line x1="2183" y1="840" x2="2757" y2="840" stroke="#d6cec4"/>
+<text x="2183" y="866" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Cook countertop</text>
+<text x="2757" y="866" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#a17343">150″ RUN · 28.32″ D</text>
+<line x1="2183" y1="886" x2="2757" y2="886" stroke="#d6cec4"/>
+<rect x="2175" y="892" width="590" height="40" rx="8" fill="#eee9e1"/>
+<text x="2183" y="912" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Cook-wall module run</text>
+<text x="2757" y="912" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#a17343">214″ · 32 / 45 / 60 / 45 / 32</text>
+<line x1="2183" y1="932" x2="2757" y2="932" stroke="#d6cec4"/>
+<text x="2183" y="958" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Built-in oven</text>
+<text x="2757" y="958" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#a17343">24″ W · STEEL / GLASS</text>
+<line x1="2183" y1="978" x2="2757" y2="978" stroke="#d6cec4"/>
+<rect x="2175" y="984" width="590" height="40" rx="8" fill="#eee9e1"/>
+<text x="2183" y="1004" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Pocket pantry door</text>
+<text x="2757" y="1004" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#a17343">32″ CLEAR · 28″ DEEP</text>
+<line x1="2183" y1="1024" x2="2757" y2="1024" stroke="#d6cec4"/>
+<text x="2183" y="1050" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Island sink</text>
+<text x="2757" y="1050" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#a17343">30″ W</text>
+<line x1="2183" y1="1070" x2="2757" y2="1070" stroke="#d6cec4"/>
+<rect x="2175" y="1076" width="590" height="40" rx="8" fill="#eee9e1"/>
+<text x="2183" y="1096" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Pantry prep sink</text>
+<text x="2757" y="1096" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#a17343">15″ W</text>
+<line x1="2183" y1="1116" x2="2757" y2="1116" stroke="#d6cec4"/>
+<text x="2175" y="1137" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="820" letter-spacing="2" fill="#674f62">ISLAND MODULES</text>
+<text x="2183" y="1180" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Stone top</text>
+<text x="2757" y="1180" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#674f62">130 × 60 × 2¼″</text>
+<line x1="2183" y1="1200" x2="2757" y2="1200" stroke="#d6cec4"/>
+<rect x="2175" y="1203" width="590" height="40" rx="8" fill="#eee9e1"/>
+<text x="2183" y="1223" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Cabinet core</text>
+<text x="2757" y="1223" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#674f62">115 × 45″</text>
+<line x1="2183" y1="1243" x2="2757" y2="1243" stroke="#d6cec4"/>
+<text x="2183" y="1266" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Working run</text>
+<text x="2757" y="1266" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#674f62">18 / 24 / 30 / 24 / 19</text>
+<line x1="2183" y1="1286" x2="2757" y2="1286" stroke="#d6cec4"/>
+<rect x="2175" y="1289" width="590" height="40" rx="8" fill="#eee9e1"/>
+<text x="2183" y="1309" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Straight seating face</text>
+<text x="2757" y="1309" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#674f62">100″</text>
+<line x1="2183" y1="1329" x2="2757" y2="1329" stroke="#d6cec4"/>
+<text x="2183" y="1352" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">End seating face</text>
+<text x="2757" y="1352" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#674f62">30″</text>
+<line x1="2183" y1="1372" x2="2757" y2="1372" stroke="#d6cec4"/>
+<rect x="2175" y="1375" width="590" height="40" rx="8" fill="#eee9e1"/>
+<text x="2183" y="1395" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Seating overhangs</text>
+<text x="2757" y="1395" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#674f62">15″</text>
+<line x1="2183" y1="1415" x2="2757" y2="1415" stroke="#d6cec4"/>
+<text x="2183" y="1438" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Diagonal wings</text>
+<text x="2757" y="1438" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#674f62">3 × 15″ RUN</text>
+<line x1="2183" y1="1458" x2="2757" y2="1458" stroke="#d6cec4"/>
+<rect x="2175" y="1461" width="590" height="40" rx="8" fill="#eee9e1"/>
+<text x="2183" y="1481" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Toe kick</text>
+<text x="2757" y="1481" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#674f62">NONE</text>
+<line x1="2183" y1="1501" x2="2757" y2="1501" stroke="#d6cec4"/>
+<text x="2175" y="1527" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="820" letter-spacing="2" fill="#4f4640">VERTICAL DATUMS</text>
+<text x="2182" y="1559" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="650" letter-spacing="0" fill="#332e2c">Ceiling underside</text>
+<text x="2758" y="1559" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0" fill="#4f4640">106″</text>
+<line x1="2182" y1="1571" x2="2758" y2="1571" stroke="#d6cec4"/>
+<rect x="2175" y="1573" width="590" height="23" rx="7" fill="#eee9e1"/>
+<text x="2182" y="1584" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="650" letter-spacing="0" fill="#332e2c">Fluted wall frame</text>
+<text x="2758" y="1584" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0" fill="#4f4640">100–106″ · 6 H</text>
+<line x1="2182" y1="1596" x2="2758" y2="1596" stroke="#d6cec4"/>
+<text x="2182" y="1609" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="650" letter-spacing="0" fill="#332e2c">Cook flanking towers</text>
+<text x="2758" y="1609" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0" fill="#4f4640">2 × 32″ W · MIRRORED BREAKS</text>
+<line x1="2182" y1="1621" x2="2758" y2="1621" stroke="#d6cec4"/>
+<rect x="2175" y="1623" width="590" height="23" rx="7" fill="#eee9e1"/>
+<text x="2182" y="1634" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="650" letter-spacing="0" fill="#332e2c">Left refrigerator</text>
+<text x="2758" y="1634" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0" fill="#4f4640">84″ H · RIGHT TOWER MATCHES</text>
+<line x1="2182" y1="1646" x2="2758" y2="1646" stroke="#d6cec4"/>
+<text x="2182" y="1659" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="650" letter-spacing="0" fill="#332e2c">Tower upper cabinets</text>
+<text x="2758" y="1659" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0" fill="#4f4640">84–100″ · 16 H · MATCHED</text>
+<line x1="2182" y1="1671" x2="2758" y2="1671" stroke="#d6cec4"/>
+<rect x="2175" y="1673" width="590" height="23" rx="7" fill="#eee9e1"/>
+<text x="2182" y="1684" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="650" letter-spacing="0" fill="#332e2c">Tall-column lower drawers</text>
+<text x="2758" y="1684" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0" fill="#4f4640">2 × 15.335″ · MATCH FEATURE ROWS</text>
+<line x1="2182" y1="1696" x2="2758" y2="1696" stroke="#d6cec4"/>
+<text x="2182" y="1709" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="650" letter-spacing="0" fill="#332e2c">Feature Breccia counter</text>
+<text x="2758" y="1709" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0" fill="#4f4640">66 × 28.96″ · TOP 36″</text>
+<line x1="2182" y1="1721" x2="2758" y2="1721" stroke="#d6cec4"/>
+<rect x="2175" y="1723" width="590" height="23" rx="7" fill="#eee9e1"/>
+<text x="2182" y="1734" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="650" letter-spacing="0" fill="#332e2c">Feature base fronts</text>
+<text x="2758" y="1734" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0" fill="#4f4640">2 × 2 EQUAL GRID</text>
+<line x1="2182" y1="1746" x2="2758" y2="1746" stroke="#d6cec4"/>
+<text x="2182" y="1759" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="650" letter-spacing="0" fill="#332e2c">Exact feature opening</text>
+<text x="2758" y="1759" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0" fill="#4f4640">36–100″ · 64 H</text>
+<line x1="2182" y1="1771" x2="2758" y2="1771" stroke="#d6cec4"/>
+<rect x="2175" y="1773" width="590" height="23" rx="7" fill="#eee9e1"/>
+<text x="2182" y="1784" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="650" letter-spacing="0" fill="#332e2c">Feature open work zone</text>
+<text x="2758" y="1784" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0" fill="#4f4640">36–62″ · 26 H</text>
+<line x1="2182" y1="1796" x2="2758" y2="1796" stroke="#d6cec4"/>
+<text x="2182" y="1809" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="650" letter-spacing="0" fill="#332e2c">Brass lift-up fronts</text>
+<text x="2758" y="1809" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0" fill="#4f4640">62–80″ · LEFT CLOSED · RIGHT 22°</text>
+<line x1="2182" y1="1821" x2="2758" y2="1821" stroke="#d6cec4"/>
+<rect x="2175" y="1823" width="590" height="23" rx="7" fill="#eee9e1"/>
+<text x="2182" y="1834" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="650" letter-spacing="0" fill="#332e2c">Brass cabinet interiors</text>
+<text x="2758" y="1834" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0" fill="#4f4640">EMPTY · UNINTERRUPTED · NO SHELF</text>
+<line x1="2182" y1="1846" x2="2758" y2="1846" stroke="#d6cec4"/>
+<text x="2182" y="1859" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="650" letter-spacing="0" fill="#332e2c">Feature shelf bays</text>
+<text x="2758" y="1859" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0" fill="#4f4640">80–90″ / 90–100″ · 10 H EACH</text>
+<line x1="2182" y1="1871" x2="2758" y2="1871" stroke="#d6cec4"/>
+<rect x="2175" y="1873" width="590" height="23" rx="7" fill="#eee9e1"/>
+<text x="2182" y="1884" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="650" letter-spacing="0" fill="#332e2c">Cook counter top</text>
+<text x="2758" y="1884" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0" fill="#4f4640">38.20″</text>
+<line x1="2182" y1="1896" x2="2758" y2="1896" stroke="#d6cec4"/>
+<text x="2182" y="1909" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="650" letter-spacing="0" fill="#332e2c">Cook windows</text>
+<text x="2758" y="1909" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0" fill="#4f4640">38.64–100″ · 61.36 H</text>
+<line x1="2182" y1="1921" x2="2758" y2="1921" stroke="#d6cec4"/>
+<rect x="2175" y="1923" width="590" height="23" rx="7" fill="#eee9e1"/>
+<text x="2182" y="1934" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="650" letter-spacing="0" fill="#332e2c">Brass hood</text>
+<text x="2758" y="1934" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0" fill="#4f4640">71.34–100″ · 28.66 H</text>
+<line x1="2182" y1="1946" x2="2758" y2="1946" stroke="#d6cec4"/>
+<text x="2182" y="1959" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="650" letter-spacing="0" fill="#332e2c">Built-in oven</text>
+<text x="2758" y="1959" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0" fill="#4f4640">26.50 H · GLASS 14.75 H</text>
+<line x1="2182" y1="1971" x2="2758" y2="1971" stroke="#d6cec4"/>
+<text x="1435" y="1512" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="820" letter-spacing="2" fill="#667863">PANTRY REGISTER</text>
+<text x="1443" y="1551" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Cabinet run</text>
+<text x="2117" y="1551" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#667863">96″</text>
+<line x1="1443" y1="1571" x2="2117" y2="1571" stroke="#d6cec4"/>
+<rect x="1435" y="1571" width="690" height="40" rx="8" fill="#eee9e1"/>
+<text x="1443" y="1591" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Base modules</text>
+<text x="2117" y="1591" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#667863">4 × 24″</text>
+<line x1="1443" y1="1611" x2="2117" y2="1611" stroke="#d6cec4"/>
+<text x="1443" y="1631" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Clear aisle</text>
+<text x="2117" y="1631" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#667863">60″</text>
+<line x1="1443" y1="1651" x2="2117" y2="1651" stroke="#d6cec4"/>
+<rect x="1435" y="1651" width="690" height="40" rx="8" fill="#eee9e1"/>
+<text x="1443" y="1671" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Cabinet depth</text>
+<text x="2117" y="1671" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#667863">27″</text>
+<line x1="1443" y1="1691" x2="2117" y2="1691" stroke="#d6cec4"/>
+<text x="1443" y="1711" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Return shelving</text>
+<text x="2117" y="1711" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#667863">48 × 15″</text>
+<line x1="1443" y1="1731" x2="2117" y2="1731" stroke="#d6cec4"/>
+<rect x="1435" y="1731" width="690" height="40" rx="8" fill="#eee9e1"/>
+<text x="1443" y="1751" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Pocket opening</text>
+<text x="2117" y="1751" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#667863">32″</text>
+<line x1="1443" y1="1771" x2="2117" y2="1771" stroke="#d6cec4"/>
+<text x="1443" y="1791" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Pocket tunnel</text>
+<text x="2117" y="1791" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#667863">28″</text>
+<line x1="1443" y1="1811" x2="2117" y2="1811" stroke="#d6cec4"/>
+<rect x="1435" y="1811" width="690" height="40" rx="8" fill="#eee9e1"/>
+<text x="1443" y="1831" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" letter-spacing="0" fill="#332e2c">Pantry window</text>
+<text x="2117" y="1831" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="0" fill="#667863">24 × 36″</text>
+<line x1="1443" y1="1851" x2="2117" y2="1851" stroke="#d6cec4"/>
+<text x="1435" y="1862" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="820" letter-spacing="2" fill="#766e68">LEGEND</text>
+<line x1="1435" y1="1902" x2="1475" y2="1902" stroke="#4f4640" stroke-width="6" stroke-linecap="round"/>
+<text x="1488" y="1902" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0.6" fill="#332e2c">ARCHITECTURE</text>
+<line x1="1685" y1="1902" x2="1725" y2="1902" stroke="#696571" stroke-width="6" stroke-linecap="round"/>
+<text x="1738" y="1902" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0.6" fill="#332e2c">CABINETRY</text>
+<line x1="1935" y1="1902" x2="1975" y2="1902" stroke="#a17343" stroke-width="6" stroke-linecap="round"/>
+<text x="1988" y="1902" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0.6" fill="#332e2c">APPLIANCES</text>
+<line x1="1435" y1="1945" x2="1475" y2="1945" stroke="#674f62" stroke-width="6" stroke-linecap="round"/>
+<text x="1488" y="1945" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0.6" fill="#332e2c">ISLAND</text>
+<line x1="1685" y1="1945" x2="1725" y2="1945" stroke="#39757a" stroke-width="6" stroke-linecap="round"/>
+<text x="1738" y="1945" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0.6" fill="#332e2c">CLEARANCES</text>
+<line x1="1935" y1="1945" x2="1975" y2="1945" stroke="#667863" stroke-width="6" stroke-linecap="round"/>
+<text x="1988" y="1945" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="820" letter-spacing="0.6" fill="#332e2c">PANTRY</text>
+<line x1="1435" y1="2009" x2="2795" y2="2009" stroke="#cfc6bb" stroke-width="2"/>
+<text x="1435" y="2041" text-anchor="start" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="720" letter-spacing="1" fill="#766e68">DIMENSIONAL DESIGN STUDY · VERIFY FIELD CONDITIONS BEFORE FABRICATION</text>
+<text x="2795" y="2041" text-anchor="end" dominant-baseline="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="850" letter-spacing="1.5" fill="#332e2c">SHEET P-01</text>
+</svg>

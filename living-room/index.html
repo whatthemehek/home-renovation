@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="An interactive, unfurnished Three.js reconstruction of the Niche House living room."
+    />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231a1714'/%3E%3Cpath d='M13 48V16h38v32M22 48V30h20v18' fill='none' stroke='%23c6a77e' stroke-width='3'/%3E%3C/svg%3E" />
+    <title>Niche House — Living Room Study</title>
+  </head>
+  <body class="living-room-page">
+    <main id="app">
+      <canvas id="scene" aria-label="Interactive 3D living-room reconstruction"></canvas>
+
+      <div class="grain" aria-hidden="true"></div>
+      <div class="vignette" aria-hidden="true"></div>
+
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Return to living-room hero view">
+          <span class="brand-mark">N</span>
+          <span>
+            <strong>NICHE HOUSE</strong>
+            <small>LIVING ROOM STUDY / 03</small>
+          </span>
+        </a>
+        <div class="project-meta">
+          <span>PHOTO-DERIVED SHELL</span>
+          <i></i>
+          <a href="/">KITCHEN</a>
+          <i></i>
+          <a href="/bathroom/">BATHROOM</a>
+        </div>
+      </header>
+
+      <section class="intro">
+        <p class="eyebrow"><span></span> UNFURNISHED LIVING ROOM</p>
+        <h1>Gathered<br />Light.</h1>
+        <p class="lede">
+          A proportion-led reconstruction of the architectural shell, fireplace,
+          openings, doors, and every fixed built-in feature visible in the supplied photographs.
+        </p>
+      </section>
+
+      <aside class="view-panel" aria-label="Living-room scene views">
+        <span class="view-label">VIEWPOINT</span>
+        <div class="view-list">
+          <button class="view-button is-active" data-view="hero"><span>01</span> Room</button>
+          <button class="view-button" data-view="fireplace"><span>02</span> Fireplace</button>
+          <button class="view-button" data-view="window"><span>03</span> Window wall</button>
+          <button class="view-button" data-view="doors"><span>04</span> Doors</button>
+          <button class="view-button" data-view="kitchen"><span>05</span> Open passage</button>
+          <button class="view-button" data-view="plan"><span>06</span> Plan</button>
+        </div>
+      </aside>
+
+      <fieldset class="bookcase-options" aria-label="Bookcase finish options">
+        <legend>BOOKCASE FINISH</legend>
+        <label class="bookcase-option">
+          <input type="radio" name="bookcase-finish" value="burl-open" data-bookcase-finish checked />
+          <span class="bookcase-option-number">01</span>
+          <span class="bookcase-option-copy">
+            <strong>Burl / Open</strong>
+            <small>Burl millwork · no back panel</small>
+          </span>
+        </label>
+        <label class="bookcase-option">
+          <input type="radio" name="bookcase-finish" value="grey-brass" data-bookcase-finish />
+          <span class="bookcase-option-number">02</span>
+          <span class="bookcase-option-copy">
+            <strong>Grey / Brass</strong>
+            <small>Grey wood · brass backs</small>
+          </span>
+        </label>
+        <label class="bookcase-option">
+          <input type="radio" name="bookcase-finish" value="brass-burl-open" data-bookcase-finish />
+          <span class="bookcase-option-number">03</span>
+          <span class="bookcase-option-copy">
+            <strong>Brass / Burl</strong>
+            <small>Brass shelves · burl · no back</small>
+          </span>
+        </label>
+      </fieldset>
+
+      <aside class="plan-proof" aria-label="Photo-derived living-room plan">
+        <span>OVERHEAD / PHOTO-DERIVED</span>
+        <strong>PROPORTION STUDY</strong>
+        <small>WINDOW ↔ OPEN PASSAGE · FIREPLACE ↔ FRENCH DOORS · NO ADJACENT ROOM BUILD</small>
+      </aside>
+
+      <footer class="footer">
+        <button class="mode-toggle" type="button" aria-label="Toggle evening lighting">
+          <span class="mode-dot"></span>
+          <span class="mode-copy"><small>ATMOSPHERE</small><strong>DAYLIGHT</strong></span>
+        </button>
+        <p class="hint"><span class="mouse-icon"></span> Drag to orbit &nbsp;·&nbsp; Scroll to explore</p>
+        <p class="credits">ARCHITECTURAL SHELL &nbsp; / &nbsp; INBUILT FEATURES &nbsp; / &nbsp; UNFURNISHED</p>
+      </footer>
+
+      <div class="loader" aria-live="polite">
+        <div class="loader-word">LIVING</div>
+        <div class="loader-track"><span></span></div>
+        <p>TRACING THE ROOM</p>
+      </div>
+    </main>
+    <script type="module" src="/src/living-room-main.js"></script>
+  </body>
+</html>

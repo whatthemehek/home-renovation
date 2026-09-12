@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1350" viewBox="0 0 1800 1350">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2eee7"/><stop offset="1" stop-color="#ded7cc"/></linearGradient>
+    <linearGradient id="marble" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#362923"/><stop offset=".38" stop-color="#725b50"/><stop offset=".55" stop-color="#d6cec1"/><stop offset=".72" stop-color="#493831"/><stop offset="1" stop-color="#211b18"/></linearGradient>
+    <pattern id="glassBlocks" width="54" height="28" patternUnits="userSpaceOnUse"><rect x="2" y="2" width="50" height="24" rx="4" fill="#c9e1df" fill-opacity=".78" stroke="#54726f" stroke-width="1.5"/><path d="M 8 14 Q 18 6 28 14 T 48 14" fill="none" stroke="#f9ffff" stroke-opacity=".75" stroke-width="2"/></pattern>
+    <pattern id="stone" width="100" height="75" patternUnits="userSpaceOnUse"><rect width="100" height="75" fill="#d9dad6"/><path d="M -10 60 C 20 15 55 85 110 20" fill="none" stroke="#a9a7a0" stroke-width="4"/><path d="M -15 18 C 35 52 62 1 115 44" fill="none" stroke="#eeeae2" stroke-width="7"/></pattern>
+    <pattern id="oak" width="32" height="80" patternUnits="userSpaceOnUse"><rect width="32" height="80" fill="#49342b"/><path d="M 8 0 C 17 20 1 40 12 80 M 23 0 C 12 23 31 53 20 80" fill="none" stroke="#765548" stroke-width="2" opacity=".65"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M 0 4 L 8 0 L 8 8 Z" fill="#242321"/></marker>
+    <style>
+      text{font-family:Inter,Helvetica,Arial,sans-serif;fill:#242321}.title{font-size:42px;font-weight:620;letter-spacing:.08em}.subtitle{font-size:18px;letter-spacing:.16em;fill:#69635c}.wall{fill:none;stroke:#242321;stroke-width:12;stroke-linejoin:miter}.thin-wall{fill:none;stroke:#242321;stroke-width:5}.zone-label{font-size:18px;font-weight:650;letter-spacing:.08em;text-anchor:middle}.zone-note{font-size:14px;letter-spacing:.08em;text-anchor:middle;fill:#5e5851}.dimension path{fill:none;stroke:#242321;stroke-width:2}.dimension text{font-size:22px;font-weight:700;text-anchor:middle;paint-order:stroke;stroke:#eee9e1;stroke-width:8px;stroke-linejoin:round}.extension{stroke:#77716a;stroke-width:1.5;stroke-dasharray:7 7}.datum{font-size:15px;letter-spacing:.1em;fill:#6f6961}.badge-value{font-size:38px;font-weight:700;fill:#f5f0e9;text-anchor:middle}.badge-label{font-size:13px;letter-spacing:.18em;fill:#cfc7bc;text-anchor:middle}
+    </style>
+  </defs>
+  <rect width="1800" height="1350" fill="url(#paper)"/>
+  <text x="110" y="78" class="title">MEASURED BATHROOM OVERHEAD</text>
+  <text x="112" y="116" class="subtitle">MODEL-DRIVEN PLAN · SUPPLIED DIMENSIONS</text>
+  <g aria-label="96 inch ceiling height"><rect x="1450" y="55" width="240" height="104" rx="8" fill="#242321"/><text x="1570" y="105" class="badge-value">96″</text><text x="1570" y="137" class="badge-label">CEILING HEIGHT</text></g>
+
+  <path class="extension" d="M 300 250 L 300 132 M 632 250 L 632 188 M 831.2 250 L 831.2 188 M 1370.7 250 L 1370.7 132"/>
+  
+  <g class="dimension">
+    <path d="M 300 205 L 632 205" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <text x="466" y="191" transform="rotate(0 466 191)">40″ SHOWER</text>
+  </g>
+  
+  <g class="dimension">
+    <path d="M 632 205 L 831.2 205" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <text x="731.6" y="191" transform="rotate(0 731.6 191)">24″ WINDOW</text>
+  </g>
+  
+  <g class="dimension">
+    <path d="M 831.2 205 L 1370.7 205" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <text x="1100.95" y="191" transform="rotate(0 1100.95 191)">65″ WALL</text>
+  </g>
+  
+  <g class="dimension">
+    <path d="M 300 145 L 1370.7 145" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <text x="835.35" y="137" transform="rotate(0 835.35 137)">129″ OVERALL WIDTH</text>
+  </g>
+
+  <path d="M 300 250 H 1370.7 V 947.2 H 1071.9 V 789.5 H 300 Z" fill="#c9c0b3" fill-opacity=".42"/>
+  <rect x="300" y="250" width="332" height="539.5" fill="url(#stone)" opacity=".93"/>
+  <rect x="632" y="250" width="199.20000000000002" height="18" fill="url(#glassBlocks)"/>
+  <rect x="831.2" y="250" width="199.20000000000002" height="10" fill="url(#oak)"/>
+  <rect x="632" y="268" width="738.7" height="131.4" fill="url(#marble)" opacity=".9" stroke="#171412" stroke-width="2"/>
+  <text x="1001.35" y="333" class="zone-label" fill="#f7f2eb">89″ EXTENDED STONE COUNTER</text>
+
+  <rect x="594.65" y="250" width="37.35" height="269.75" fill="#d9d2c8" stroke="#242321" stroke-width="3"/>
+  <line x1="613.325" y1="521.825" x2="613.325" y2="787.4250000000001" stroke="#537a7b" stroke-width="7"/>
+  <path d="M 613.325 654.625 L 613.325 386.95000000000005" stroke="#537a7b" stroke-width="3" stroke-dasharray="10 8" marker-end="url(#arrow)"/>
+  <text x="466" y="490.70000000000005" class="zone-label">40″ × 65″ SHOWER</text>
+  <text x="466" y="523.9000000000001" class="zone-note">32.5″ POCKET + 32.5″ DOOR / MOLDING</text>
+
+  <rect x="831.2" y="268" width="199.20000000000002" height="131.4" fill="url(#marble)" stroke="#171412" stroke-width="2"/>
+  <rect x="1030.4" y="268" width="340.3" height="123.10000000000002" fill="url(#oak)" stroke="#171412" stroke-width="2"/>
+  <ellipse cx="1200.5500000000002" cy="337.15" rx="63" ry="38" fill="#e9e4dc" stroke="#3b3935" stroke-width="3"/>
+  <text x="731.6" y="449.20000000000005" class="zone-label">GLASS BLOCKS</text>
+  <text x="930.8000000000001" y="449.20000000000005" class="zone-label" fill="#f7f2eb">STONE PIER</text>
+  <text x="1200.5500000000002" y="449.20000000000005" class="zone-label" fill="#f7f2eb">VANITY / MIRROR</text>
+
+  <rect x="1071.9" y="789.5" width="298.8" height="157.70000000000002" fill="#bdb3a5" fill-opacity=".58"/>
+  <ellipse cx="1221.3000000000002" cy="855.9000000000001" rx="70" ry="105" fill="#eeeae3" stroke="#3a3834" stroke-width="4"/>
+  <text x="1221.3000000000002" y="901.5500000000001" class="zone-label">TOILET POCKET</text>
+  <text x="1221.3000000000002" y="922.3000000000001" class="zone-note">36″ × 19″ EXTENSION</text>
+
+  <path class="wall" d="M 300 250 H 632 M 831.2 250 H 1370.7 V 947.2 H 1071.9 V 789.5 H 980.6 M 715 789.5 H 300 V 250"/>
+  <path class="thin-wall" d="M 632 250 H 831.2" opacity=".55"/>
+  <path class="extension" d="M 715 789.5 V 822.7 M 980.6 789.5 V 822.7"/>
+  <text x="847.8000000000001" y="816.0600000000001" class="zone-label">32″ OPEN ENTRY</text>
+
+  <path class="extension" d="M 300 250 L 205 250 M 300 789.5 L 205 789.5 M 1370.7 250 L 1470 250 M 1370.7 789.5 L 1470 789.5 M 1370.7 947.2 L 1470 947.2"/>
+  
+  <g class="dimension">
+    <path d="M 235 250 L 235 789.5" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <text x="210" y="519.75" transform="rotate(-90 210 519.75)">65″ SHOWER LONG WALL / MAIN DEPTH</text>
+  </g>
+  
+  <g class="dimension">
+    <path d="M 1435 250 L 1435 789.5" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <text x="1463" y="519.75" transform="rotate(90 1463 519.75)">65″ MAIN</text>
+  </g>
+  
+  <g class="dimension">
+    <path d="M 1435 789.5 L 1435 947.2" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <text x="1463" y="868.35" transform="rotate(90 1463 868.35)">+ 19″ POCKET</text>
+  </g>
+  
+  <g class="dimension">
+    <path d="M 1520 250 L 1520 947.2" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <text x="1550" y="598.6" transform="rotate(90 1550 598.6)">84″ MAX DEPTH</text>
+  </g>
+
+  <g transform="translate(300 1150)"><text x="0" y="0" class="datum">MEASURED DATUM</text><text x="0" y="34" style="font-size:20px;font-weight:650">40″ + 24″ + 65″ = 129″</text><text x="0" y="68" style="font-size:18px;fill:#5e5851">Main depth 65″; retained toilet projection adds 19″ for an 84″ maximum depth.</text><text x="0" y="98" style="font-size:16px;fill:#746d65">The shower door and molding occupy the full 32.5″ front half of the 65″ wall.</text></g>
+</svg>
