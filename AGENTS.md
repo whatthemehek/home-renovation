@@ -1,0 +1,3 @@
+The local renovation site runs on port 5011. The user service `niche-house-publish.timer` checks for site edits every minute, builds the production site, and publishes it behind the Cloudflare login. The Pages workflow publishes the public entry page. Its release record identifies the protected build.
+
+After editing the site on hmsharbor, run `systemctl --user start niche-house-publish.service` and check the result. The publisher pushes its allowlisted files from a separate checkout. Keep new renovation source, CAD, room assets, private correspondence, and credentials out of the public repository. The publisher logs are available with `journalctl --user -u niche-house-publish.service`.
