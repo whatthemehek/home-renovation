@@ -1,0 +1,41 @@
+name: Publish Niche House entry
+on:
+  push:
+    branches: [main]
+    paths:
+      - hosting/pages/**
+      - .github/workflows/renovation-pages.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: renovation-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: hosting/pages
+          persist-credentials: false
+      - name: Prepare public entry
+        run: |
+          mkdir "$RUNNER_TEMP/entry"
+          cp hosting/pages/index.html "$RUNNER_TEMP/entry/index.html"
+          cp hosting/pages/index.html "$RUNNER_TEMP/entry/404.html"
+          cp hosting/pages/release.json "$RUNNER_TEMP/entry/release.json"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/entry
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

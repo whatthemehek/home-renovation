@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Niche House</title>
+  <script>
+    const destination = new URL("https://niche-house-renovation.overlakedebatemehek.workers.dev/");
+    const project = "/home-renovation";
+    if (location.pathname.startsWith(project + "/")) {
+      destination.pathname = location.pathname.slice(project.length);
+    }
+    destination.search = location.search;
+    destination.hash = location.hash;
+    location.replace(destination.href);
+  </script>
+  <meta http-equiv="refresh" content="0;url=https://niche-house-renovation.overlakedebatemehek.workers.dev/">
+</head>
+<body>
+  <p><a href="https://niche-house-renovation.overlakedebatemehek.workers.dev/">Sign in to Niche House</a></p>
+</body>
+</html>
